@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn MS Office Step by Step | Inevitable Computer Education &amp; Software Training</title>
+<meta name="description" content="200 guided lessons in Basic Computer, MS Word, Excel and PowerPoint, plus 10 practical projects with an AI mentor and a certification quiz. Inevitable Computer Education &amp; Software Training.">
+<meta property="og:title" content="Learn MS Office Step by Step">
+<meta property="og:description" content="Basic Computer, Word, Excel and PowerPoint: 200 guided lessons, 10 projects and a certification quiz.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23f97316'/%3E%3Ctext x='50' y='72' font-size='64' font-weight='800' text-anchor='middle' fill='white' font-family='Arial'%3EI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1646;--soft:#5d5a7d;--violet:#6d28d9;--deep:#2a1a78;--pink:#db2777;--amber:#f59e0b;--teal:#0d9488;--blue:#2563eb;--paper:#f6f3ff;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:18px/1.6 'Mukta',system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:'Fredoka','Mukta',system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* hero */
+.hero{color:#fff;background:radial-gradient(circle at 85% 12%,#ec4899 0,transparent 32%),radial-gradient(circle at 8% 90%,#14b8a6 0,transparent 30%),linear-gradient(135deg,#22155e,#4c1d95 60%,#86198f);padding-bottom:70px;overflow:hidden}
+.top{display:flex;align-items:center;gap:12px;padding:18px 0}
+.logo{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font:700 26px 'Fredoka',sans-serif;background:linear-gradient(145deg,#fbbf24,#f97316);box-shadow:0 5px 0 #b45309}
+.brand b{display:block;font:600 18px/1.1 'Fredoka',sans-serif}.brand span{color:#fcd34d;font-size:14px;font-weight:600}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding-top:26px}
+.hero h1{font-size:clamp(34px,5.4vw,56px);font-weight:700;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+.hero p.lead{font-size:20px;color:#ece6ff;max-width:34em;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;text-decoration:none;font:600 18px 'Fredoka',sans-serif;padding:13px 26px;border-radius:16px;color:#fff;transition:transform .12s}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:translateY(3px)}
+.b-main{background:linear-gradient(180deg,#f59e0b,#ea580c);box-shadow:0 6px 0 #9a3412}
+.b-wa{background:linear-gradient(180deg,#22c55e,#15803d);box-shadow:0 6px 0 #14532d}
+.note{margin-top:18px;color:#d9cffc;font-size:16px}
+
+/* the lesson card (the product itself) */
+.stage{perspective:1100px}
+.lesson{background:#fff;color:var(--ink);border-radius:22px;padding:22px;transform:rotateY(-9deg) rotateX(4deg) rotate(1.5deg);box-shadow:0 10px 0 rgba(0,0,0,.22),0 30px 50px rgba(0,0,0,.4)}
+.lesson small{color:var(--soft);font-weight:600}
+.lesson h3{font-size:22px;margin:6px 0 14px}
+.st{display:flex;gap:12px;margin:12px 0;align-items:flex-start;font-size:16.5px}
+.n{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font:600 15px 'Fredoka',sans-serif;background:linear-gradient(145deg,#f472b6,#be185d);box-shadow:0 3px 0 #831843}
+kbd{background:#fff;border:2px solid #c4b5fd;border-bottom-width:4px;border-radius:8px;padding:0 8px;font:700 14px ui-monospace,Consolas,monospace;color:#4c1d95}
+.chip{display:inline-block;background:#ede9fe;color:#4c1d95;border:1px solid #c4b5fd;border-radius:99px;padding:0 12px;font-weight:700;font-size:15px}
+.arr{margin:0 5px;color:#7c3aed;font-weight:700}
+.tipbox{margin-top:14px;background:linear-gradient(135deg,#d1fae5,#a7f3d0);border-radius:14px;padding:10px 14px;font-size:15.5px}
+
+/* sections */
+section{padding:64px 0}
+section h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin-bottom:12px}
+.sub{color:var(--soft);max-width:38em;margin:0 0 30px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.tile{color:#fff;border-radius:22px;padding:22px;box-shadow:0 8px 0 rgba(0,0,0,.2),0 18px 26px rgba(40,20,90,.25);text-shadow:0 2px 3px rgba(0,0,0,.22)}
+.tile .big{font-size:46px;line-height:1;filter:drop-shadow(0 5px 3px rgba(0,0,0,.3))}
+.tile h3{font-size:23px;margin:12px 0 6px}.tile p{margin:0;font-size:16.5px}
+.t1{background:linear-gradient(145deg,#a78bfa,#6d28d9)}.t2{background:linear-gradient(145deg,#60a5fa,#1d4ed8)}
+.t3{background:linear-gradient(145deg,#34d399,#047857)}.t4{background:linear-gradient(145deg,#fb923c,#dc2626)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.proj{background:#fff;border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 4px 0 #ddd6fe}
+.proj b{font-weight:700}.tag{margin-left:auto;flex:none;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:#f1edff;color:#5b21b6}
+.alt{background:#fff}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;background:var(--paper);border-radius:20px;padding:20px 20px 20px 20px;box-shadow:0 6px 0 #ddd6fe}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;margin-bottom:10px;color:#fff;font:600 19px 'Fredoka',sans-serif;background:linear-gradient(145deg,#8b5cf6,#6d28d9);box-shadow:0 4px 0 #4c1d95}
+.steps b{font:600 20px 'Fredoka',sans-serif;display:block;margin-bottom:4px}
+.price{color:#fff;background:linear-gradient(135deg,#22155e,#6d28d9 55%,#be185d);border-radius:28px;padding:38px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;box-shadow:0 10px 0 rgba(0,0,0,.2),0 24px 40px rgba(40,20,90,.35)}
+.price h2{margin-bottom:8px}.amt{font:700 58px 'Fredoka',sans-serif;color:#fde68a;line-height:1}
+.price ul{margin:14px 0 0;padding-left:20px;color:#ece6ff}
+.price .btns{flex-direction:column}
+details{background:#fff;border-radius:16px;padding:14px 18px;margin-bottom:12px;box-shadow:0 4px 0 #ddd6fe}
+summary{cursor:pointer;font:600 19px 'Fredoka',sans-serif}
+details p{margin:10px 0 2px;color:var(--soft)}
+footer{background:#1d1646;color:#d9cffc;padding:34px 0 90px;font-size:16px}
+footer b{color:#fff;font-family:'Fredoka',sans-serif;font-size:19px}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:10;text-decoration:none;color:#fff;font:600 17px 'Fredoka',sans-serif;padding:12px 20px;border-radius:99px;background:linear-gradient(180deg,#22c55e,#15803d);box-shadow:0 5px 0 #14532d,0 10px 22px rgba(0,0,0,.3)}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}.lesson{transform:none}.price{grid-template-columns:1fr}.price .btns{flex-direction:row}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="top"><div class="logo">I</div><div class="brand"><b>Inevitable Computer Education</b><span>&amp; Software Training</span></div></div>
+  <div class="hero-grid">
+   <div>
+    <h1>Learn MS Office as if a teacher is sitting beside you</h1>
+    <p class="lead">200 step-by-step lessons in Basic Computer, Word, Excel and PowerPoint, then 10 real projects with an AI mentor, and a certification quiz at the end.</p>
+    <div class="btns">
+     <a class="btn b-main" href="https://learn.inevitable-referral.duckdns.org" target="_blank" rel="noopener">Register and try free lessons</a>
+     <a class="btn b-wa" href="https://wa.me/918500026236?text=Hi%2C%20I%20want%20to%20know%20about%20the%20MS%20Office%20course" target="_blank" rel="noopener">Ask on WhatsApp</a>
+    </div>
+    <p class="note">For school students, college students and job seekers. Works on phone and computer.</p>
+   </div>
+   <div class="stage" aria-label="Example lesson">
+    <div class="lesson">
+     <small>Lesson 12 of 50 &middot; MS Word</small>
+     <h3>How do I change the font, size and colour of my text?</h3>
+     <div class="st"><span class="n">1</span><div>Select the text by dragging over it, or press <kbd>Ctrl</kbd> + <kbd>A</kbd> to select everything.</div></div>
+     <div class="st"><span class="n">2</span><div>Click <span class="chip">Home</span><span class="arr">&rsaquo;</span><span class="chip">Font</span> and choose a font such as Calibri.</div></div>
+     <div class="st"><span class="n">3</span><div>Press <kbd>Ctrl</kbd> + <kbd>B</kbd> for bold and <kbd>Ctrl</kbd> + <kbd>U</kbd> for underline.</div></div>
+     <div class="tipbox"><b>Teacher&rsquo;s tip:</b> use at most two fonts in one document.</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <h2>Four modules, 50 lessons each</h2>
+  <p class="sub">Every lesson is a plain question, such as &ldquo;How do I make a table?&rdquo;, answered in numbered steps with the exact keys to press and menus to click.</p>
+  <div class="tiles">
+   <div class="tile t1"><div class="big">🖥️</div><h3>Basic Computer</h3><p>Files and folders, Wi-Fi, printing, shortcuts, safe downloads and everyday Windows skills.</p></div>
+   <div class="tile t2"><div class="big">📝</div><h3>MS Word</h3><p>Letters, tables, borders, headers, mail merge, resumes, certificates and long documents.</p></div>
+   <div class="tile t3"><div class="big">📊</div><h3>Excel and Advanced Excel</h3><p>Formulas, IF, lookups, charts, pivot tables, dashboards and data cleaning.</p></div>
+   <div class="tile t4"><div class="big">🎬</div><h3>PowerPoint</h3><p>Design, animation, SmartArt, charts, presenter tools and how to present with confidence.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>10 projects you can show</h2>
+  <p class="sub">After the lessons you build real documents, guided one step at a time by the AI mentor. It answers in English or Telugu.</p>
+  <div class="projects">
+   <div class="proj"><b>Leave letter to the Principal</b><span class="tag">Word</span></div>
+   <div class="proj"><b>School event poster</b><span class="tag">Word</span></div>
+   <div class="proj"><b>Professional resume</b><span class="tag">Word</span></div>
+   <div class="proj"><b>Student marks sheet and result</b><span class="tag">Excel</span></div>
+   <div class="proj"><b>Monthly budget tracker</b><span class="tag">Excel</span></div>
+   <div class="proj"><b>Attendance and fee register</b><span class="tag">Adv. Excel</span></div>
+   <div class="proj"><b>Sales dashboard with pivots</b><span class="tag">Adv. Excel</span></div>
+   <div class="proj"><b>College introduction slides</b><span class="tag">PowerPoint</span></div>
+   <div class="proj"><b>Science or startup pitch deck</b><span class="tag">PowerPoint</span></div>
+   <div class="proj"><b>Event pack with mail merge</b><span class="tag">All three</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">Start free, then unlock the full pack when you are ready.</p>
+  <ol class="steps">
+   <li><b>Register</b>Create your account and open the free sample lessons.</li>
+   <li><b>Unlock the pack</b>Pay by UPI and send the reference number. Access opens once we confirm.</li>
+   <li><b>Learn and build</b>Finish the four modules, then complete the 10 projects.</li>
+   <li><b>Take the quiz</b>Take the certification quiz and receive your certificate by email when you pass.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <div class="price">
+   <div>
+    <h2>MS Office Complete Pack</h2>
+    <div class="amt">₹3000 <span style="font-size:20px;color:#ece6ff">one-time</span></div>
+    <ul>
+     <li>200 guided lessons across four modules</li>
+     <li>10 practical projects with an AI mentor</li>
+     <li>Practice quizzes and revision questions</li>
+     <li>Certification quiz link after the projects</li>
+    </ul>
+   </div>
+   <div class="btns">
+    <a class="btn b-main" href="https://learn.inevitable-referral.duckdns.org" target="_blank" rel="noopener">Register now</a>
+    <a class="btn b-wa" href="https://wa.me/918500026236?text=Hi%2C%20I%20want%20to%20join%20the%20MS%20Office%20Complete%20Pack" target="_blank" rel="noopener">Message us</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>Questions students ask</h2>
+  <details><summary>Do I need a computer?</summary><p>You can read the lessons on your phone, but to practise the steps you need a computer with MS Office installed.</p></details>
+  <details><summary>Which Office version do the lessons use?</summary><p>Steps are written for Windows 10 or 11 and Microsoft 365 or Office 2019 and later. A few lessons mention features that need Microsoft 365.</p></details>
+  <details><summary>How do I get the certificate?</summary><p>After the lessons and projects, you take the certification quiz through the link on your course page. When you pass, the certificate is sent to your registered email.</p></details>
+  <details><summary>I study at Inevitable Institute. Do I pay again?</summary><p>Ask your trainer for the institute code and enter it when you register.</p></details>
+  <details><summary>What if I forget my password?</summary><p>Message us on WhatsApp and we will help you.</p></details>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <b>Inevitable Computer Education &amp; Software Training</b><br>
+  Questions? WhatsApp us on <a href="https://wa.me/918500026236" target="_blank" rel="noopener">8500026236</a>.
+ </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918500026236?text=Hi%2C%20I%20want%20to%20know%20about%20the%20MS%20Office%20course" target="_blank" rel="noopener">WhatsApp us</a>
+</body>
+</html>
